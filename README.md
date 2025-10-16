@@ -10,8 +10,8 @@ This is a solution to the [Blog preview card challenge](https://www.frontendment
 
 ## 🔗 Links
 
-* **Live Site URL:** [https://blackmagenuit.github.io/blog-preview-card/](https://blackmagenuit.github.io/blog-preview-card/) *(coming soon)*
-* **Solution URL:** [https://github.com/blackmagenuit/blog-preview-card](https://github.com/blackmagenuit/blog-preview-card)
+* **Live Site URL:** [https://blackmagenuit.github.io/Blog-preview-card/](https://blackmagenuit.github.io/Blog-preview-card/) 
+* **Solution URL:** [https://github.com/blackmagenuit/Blog-preview-card](https://github.com/blackmagenuit/blog-preview-card)
 * **Frontend Mentor Profile:** [https://www.frontendmentor.io/profile/blackmagenuit](https://www.frontendmentor.io/profile/blackmagenuit)
 
 ---
